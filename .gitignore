@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+backend/venv/
+venv/
+
+# Caches and builds
+.next/
+frontend/.next/
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+frontend/tsconfig.tsbuildinfo
+frontend/next-env.d.ts
+
+# Secrets and environment configurations
+.env
+.env.local
+.env.*
+!.env.example
+!frontend/.env.local.example
+
+# Database data
+backend/chroma_data/
+
+# OS files
+.DS_Store
+Thumbs.db
